@@ -1,2 +1,0 @@
-# Tik
-Jdtt
